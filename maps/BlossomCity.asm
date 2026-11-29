@@ -19,9 +19,6 @@ BlossomCity_MapScriptHeader:
 	person_event SPRITE_POKEFAN_F, 11, 23, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_NPC_BROWN, PERSONTYPE_COMMAND, jumptextfaceplayer, BlossomCityParkNPCText, -1
 	person_event SPRITE_CHILD, 13, 25, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 1, -1, -1, PAL_NPC_RED, PERSONTYPE_COMMAND, jumptextfaceplayer, BlossomCityNPC3Text, -1
 
-BlossomCitySouvenirReceptionistScript:
-    pokemart MARTTYPE_BLOSSOM_SOUVENIR, MART_BLOSSOM_SOUVENIR
-
 BlossomCitySignText:
     text "BLOSSOM CITY"
 

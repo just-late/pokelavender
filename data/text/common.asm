@@ -4097,20 +4097,31 @@ _BuenaComeAgainText::
 	line "back again!"
 	done
 
-SECTION "_BlossomSouvenirWelcomeText", ROMX
-_BlossomSouvenirWelcomeText::
-	text "Welcome to the"
-	line "BLOSSOM SOUVENIR"
-	cont "SHOP!"
-
-	para "How may I"
-	line "help you?"
+SECTION "_LesterMartWelcomeText", ROMX
+_LesterMartWelcomeText::
+	ntag " LESTER "
+	text "What can I get"
+	line "for you?"
 	done
 
-SECTION "_BlossomSouvenirComeAgainText", ROMX
-_BlossomSouvenirComeAgainText::
-	text "Okay… please come"
-	line "again!"
+SECTION "_LesterMartComeAgainText", ROMX
+_LesterMartComeAgainText::
+	ntag " LESTER "
+	text "Have a good one,"
+	line "kiddo."
+	done
+
+SECTION "_BillieMartWelcomeText", ROMX
+_BillieMartWelcomeText::
+	ntag " BILLIE "
+	text "What can I get"
+	line "for you?"
+	done
+
+SECTION "_BillieMartComeAgainText", ROMX
+_BillieMartComeAgainText::
+	ntag " BILLIE "
+	text "Come again, hon."
 	done
 
 SECTION "_ShadyMartWelcomeText", ROMX

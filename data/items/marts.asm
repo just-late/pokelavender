@@ -44,6 +44,7 @@ Marts:
 	dw BattleFactoryMart3
 	dw BlossomSouvenirShop
 	dw OredaleMart
+	dw LBRestaurant
 	assert_table_length NUM_MARTS
 
 MosshillMart:
@@ -537,4 +538,14 @@ OredaleMart:
 	db BURN_HEAL
 	db ICE_HEAL
 	db REVIVE
+	db -1
+
+LBRestaurant:
+	db 6 ; # items
+	db FRESH_WATER
+	db LEMONADE
+	db SODA_POP
+	db BERRY_JUICE
+	db MOOMOO_MILK
+	db RAGECANDYBAR
 	db -1

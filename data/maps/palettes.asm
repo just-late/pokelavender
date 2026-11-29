@@ -72,6 +72,7 @@ ENDM
 	special_bg_pal map,      OREDALE_CITY,				  PAL_TIMEOFDAY, OredaleCityPalette
 	special_bg_pal map,      BLOSSOM_DEPT_STORE_ROOF,     PAL_TIMEOFDAY, BlossomDeptStoreRoofPalette
 	special_bg_pal map,		 BLOSSOM_GAME_CORNER,		  PAL_SINGLE,    GameCornerPalette
+	special_bg_pal map,	     BLOSSOM_SOUTH_RESTAURANT,	  PAL_SINGLE,	 RestaurantPalette
 	special_bg_pal landmark, WHIRL_ISLANDS,               PAL_SINGLE,    WhirlIslandsPalette
 	special_bg_pal landmark, MT_MORTAR,                   PAL_SINGLE,    DarkCavePalette
 	special_bg_pal landmark, DARK_CAVE,                   PAL_SINGLE,    DarkCavePalette
@@ -102,8 +103,8 @@ INCLUDE "maps/BlossomDeptStoreRoof.pal"
 SandstormPalette:
 INCLUDE "maps/sandstorm.pal"
 
-JungleQuarterPalette:
-INCLUDE "maps/JungleQuarter.pal"
+RestaurantPalette:
+INCLUDE "maps/BlossomSouthRestaurant.pal"
 
 BlindingFlashPalette:
 if !DEF(MONOCHROME)

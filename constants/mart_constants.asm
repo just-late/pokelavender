@@ -12,7 +12,8 @@
 	const MARTTYPE_TM
 	const MARTTYPE_BLUECARD
 	const MARTTYPE_BP
-	const MARTTYPE_BLOSSOM_SOUVENIR
+	const MARTTYPE_LESTER
+	const MARTTYPE_BILLIE
 	const MARTTYPE_SHADY
 
 ; Marts indexes (see data/items/marts.asm)
@@ -61,4 +62,5 @@
 	const MART_BATTLEFACTORY_3
 	const MART_BLOSSOM_SOUVENIR
 	const MART_OREDALE
+	const MART_LB_RESTAURANT
 DEF NUM_MARTS EQU const_value

@@ -143,6 +143,7 @@ INCLUDE "maps/BlossomGameCorner.asm"
 INCLUDE "maps/BlossomCityWest.asm"
 INCLUDE "maps/BlossomCityDocks.asm"
 INCLUDE "maps/BlossomCitySouth.asm"
+INCLUDE "maps/BlossomSouthRestaurant.asm"
 
 SECTION "Granite Village Scripts", ROMX
 

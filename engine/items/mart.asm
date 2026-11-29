@@ -33,7 +33,8 @@ OpenMartDialog::
 	dw TMMart
 	dw BlueCardMart
 	dw BTMart
-	dw BlossomSouvenirMart
+	dw LesterMart
+	dw BillieMart
 	dw ShadyMart
 
 MartDialog:
@@ -169,13 +170,22 @@ BTMart:
 	ld hl, Text_BTMart_ComeAgain
 	jmp MartTextbox
 
-BlossomSouvenirMart:
+LesterMart:
 	call FarReadMart
 	call LoadStandardMenuHeader
-	ld hl, Text_BlossomSouvenir_Welcome
+	ld hl, Text_LesterMart_Welcome
 	call MartTextbox
 	call BuyMenu
-	ld hl, Text_BlossomSouvenir_ComeAgain
+	ld hl, Text_LesterMart_ComeAgain
+	jmp MartTextbox
+
+BillieMart:
+	call FarReadMart
+	call LoadStandardMenuHeader
+	ld hl, Text_BillieMart_Welcome
+	call MartTextbox
+	call BuyMenu
+	ld hl, Text_BillieMart_ComeAgain
 	jmp MartTextbox
 
 ShadyMart:
@@ -1369,14 +1379,21 @@ Text_BlueCardMart_ComeAgain:
 	text_far _BuenaComeAgainText
 	text_end
 
-Text_BlossomSouvenir_Welcome:
-	; Welcome to the BLOSSOM SOUVENIR SHOP! How may I help you?
-	text_far _BlossomSouvenirWelcomeText
+Text_LesterMart_Welcome:
+	text_far _LesterMartWelcomeText
 	text_end
 
-Text_BlossomSouvenir_ComeAgain:
+Text_LesterMart_ComeAgain:
 	; Okay… please come again!
-	text_far _BlossomSouvenirComeAgainText
+	text_far _LesterMartComeAgainText
+	text_end
+
+Text_BillieMart_Welcome:
+	text_far _BillieMartWelcomeText
+	text_end
+
+Text_BillieMart_ComeAgain:
+	text_far _BillieMartComeAgainText
 	text_end
 
 Text_ShadyMart_Welcome:
