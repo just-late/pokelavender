@@ -101,31 +101,24 @@
 	tilecoll WALL, WALL, WALL, WALL ; 64
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 65
 	tilecoll FLOOR, FLOOR, WALL, FLOOR ; 66
-	tilecoll WALL, ELEVATOR_BUTTON, FLOOR, FLOOR ; 67
-	tilecoll DOOR, WALL, FLOOR, FLOOR ; 68
-	tilecoll WALL, WALL, WALL, WALL ; 69
+	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 67
+	tilecoll WALL, WALL, LEFT_WALL, FLOOR ; 68
+	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 69
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 6a
-	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 6b
-	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 6c
-	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 6d
-	tilecoll WALL, WALL, WALL, WALL ; 6e
-	tilecoll WALL, WALL, WALL, WALL ; 6f
-	tilecoll FLOOR, WALL, WALL, FLOOR ; 70
-	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 71
-	tilecoll WARP_CARPET_DOWN, WARP_CARPET_DOWN, WARP_CARPET_DOWN, WARP_CARPET_DOWN ; 72
-	tilecoll FLOOR, WALL, WALL, WALL ; 73
-	tilecoll WALL, WALL, WALL, WALL ; 74
-	tilecoll WALL, WALL, FLOOR, FLOOR ; 75
-	tilecoll WALL, FLOOR, WALL, FLOOR ; 76
+	tilecoll FLOOR, WALL, FLOOR, FLOOR ; 6b
+	tilecoll FLOOR, FLOOR, WARP_CARPET_DOWN, WARP_CARPET_DOWN ; 6c
+	tilecoll FLOOR, FLOOR, FLOOR, WALL ; 6d
+	tilecoll WALL, WALL, FLOOR, FLOOR ; 6e
+	tilecoll FLOOR, FLOOR, FLOOR, WALL ; 6f
+	tilecoll FLOOR, FLOOR, WALL, WALL ; 70
+	tilecoll LEFT_WALL, FLOOR, LEFT_WALL, FLOOR ; 71
+	tilecoll WALL, WALL, WALL, WALL ; 72
+	tilecoll WALL, WALL, FLOOR, RIGHT_WALL ; 73
+	tilecoll WALL, WALL, FLOOR, FLOOR ; 74
+	tilecoll WALL, WALL, WALL, WALL ; 75
+	tilecoll WALL, WALL, FLOOR, FLOOR ; 76
 	tilecoll WALL, WALL, WALL, WALL ; 77
-	tilecoll WALL, WALL, WALL, WALL ; 78
-	tilecoll FLOOR, WALL, FLOOR, WALL ; 79
+	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 78
+	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 79
 	tilecoll WALL, WALL, WALL, WALL ; 7a
-	tilecoll WALL, WALL, FLOOR, FLOOR ; 7b
-	tilecoll FLOOR, WALL, WALL, WALL ; 7c
-	tilecoll WALL, WALL, WALL, WALL ; 7d
-	tilecoll WALL, WALL, WALL, WALL ; 7e
-	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 7f
-	tilecoll WALL, WALL, LEFT_WALL, FLOOR ; 80
-	tilecoll DOOR, WALL, FLOOR, FLOOR ; 81
-	tilecoll WALL, WALL, FLOOR, RIGHT_WALL ; 82
+	tilecoll , , ,  ; 7b

@@ -50,5 +50,5 @@ BlossomRestaurantNPC10Text:
 
 BlossomRestaurantNoveltiesFridgeText:
 	text "It's stocked full"
-	line "of packaged sweets."
+	line "of cold treats."
 	done
