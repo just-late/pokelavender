@@ -76,12 +76,12 @@ GetColorChannelVariedByDV:
 
 .plus4
 	ld a, d
-	add 4
+	add 9
 	jr .ceil
 
 .minus4
 	ld a, d
-	sub 4
+	sub 10
 	jr .floor
 
 VaryRedByDV:
