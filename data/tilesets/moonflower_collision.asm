@@ -158,9 +158,9 @@
 	tilecoll FLOOR, WALL, FLOOR, WALL ; 9d
 	tilecoll FLOOR, FLOOR, WALL, WALL ; 9e
 	tilecoll FLOOR, FLOOR, WALL, FLOOR ; 9f
-	tilecoll FLOOR, FLOOR, TRASH_CAN, TRASH_CAN ; a0
-	tilecoll FLOOR, FLOOR, WALL, WALL ; a1
-	tilecoll FLOOR, FLOOR, FLOOR, WALL ; a2
+	tilecoll PUDDLE, FLOOR, PUDDLE, FLOOR ; a0
+	tilecoll FLOOR, FLOOR, PUDDLE, FLOOR ; a1
+	tilecoll PUDDLE, FLOOR, PUDDLE, PUDDLE ; a2
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; a3
 	tilecoll WALL, WALL, WALL, WALL ; a4
 	tilecoll WALL, WALL, FLOOR, FLOOR ; a5
@@ -230,12 +230,12 @@
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; e5
 	tilecoll WALL, HEADBUTT_TREE, WALL, HEADBUTT_TREE ; e6
 	tilecoll WATER, WATER, WATER, WATER ; e7
-	tilecoll PUDDLE, PUDDLE, PUDDLE, PUDDLE ; e8
+	tilecoll FLOOR, FLOOR, PUDDLE, PUDDLE ; e8
 	tilecoll WALL, WALL, WALL, WALL ; e9
 	tilecoll WALL, WALL, WALL, WALL ; ea
 	tilecoll WALL, FLOOR, WALL, WALL ; eb
-	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; ec
-	tilecoll FLOOR, FLOOR, FLOOR, WALL ; ed
+	tilecoll FLOOR, FLOOR, PUDDLE, PUDDLE ; ec
+	tilecoll FLOOR, FLOOR, PUDDLE, PUDDLE ; ed
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; ee
 	tilecoll FLOOR, FLOOR, WALL, WALL ; ef
 	tilecoll WALL, WALL, WALL, WALL ; f0
