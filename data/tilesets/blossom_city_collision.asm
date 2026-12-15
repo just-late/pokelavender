@@ -107,17 +107,17 @@
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 6a
 	tilecoll WALL, WALL, DOOR, WALL ; 6b
 	tilecoll WALL, FLOOR, WALL, WALL ; 6c
-	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 6d
+	tilecoll FLOOR, FLOOR, LEFT_WALL, FLOOR ; 6d
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 6e
 	tilecoll WALL, WALL, WALL, WALL ; 6f
-	tilecoll WALL, WALL, WATER, WATER ; 70
+	tilecoll WALL, WALL, PUDDLE, PUDDLE ; 70
 	tilecoll WALL, WALL, WALL, WALL ; 71
 	tilecoll WALL, WALL, WALL, WALL ; 72
 	tilecoll WALL, WALL, WALL, WALL ; 73
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 74
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 75
 	tilecoll FLOOR, WALL, FLOOR, FLOOR ; 76
-	tilecoll WALL, WALL, FLOOR, WALL ; 77
+	tilecoll WALL, WALL, LEFT_WALL, WALL ; 77
 	tilecoll FLOOR, WALL, FLOOR, WALL ; 78
 	tilecoll FLOOR, WALL, FLOOR, FLOOR ; 79
 	tilecoll WALL, WALL, FLOOR, FLOOR ; 7a
@@ -227,3 +227,29 @@
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; e2
 	tilecoll WALL, WALL, WALL, WALL ; e3
 	tilecoll WALL, WALL, WALL, WALL ; e4
+	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; e5
+	tilecoll WALL, WALL, FLOOR, RIGHT_WALL ; e6
+	tilecoll WALL, WALL, PUDDLE, FLOOR ; e7
+	tilecoll WALL, WALL, WALL, CAVE ; e8
+	tilecoll WALL, WALL, FLOOR, FLOOR ; e9
+	tilecoll FLOOR, FLOOR, FLOOR, WALL ; ea
+	tilecoll LEFT_WALL, FLOOR, FLOOR, WALL ; eb
+	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; ec
+	tilecoll TALL_GRASS, TALL_GRASS, TALL_GRASS, TALL_GRASS ; ed
+	tilecoll WALL, WALL, WALL, WALL ; ee
+	tilecoll FLOOR, FLOOR, WALL, WALL ; ef
+	tilecoll WATER, WATER, WATER, WATER ; f0
+	tilecoll WATER, WATER, WATER, WATER ; f1
+	tilecoll WATER, WATER, WATER, WATER ; f2
+	tilecoll WALL, WALL, WALL, WALL ; f3
+	tilecoll WATER, WATER, WATER, WATER ; f4
+	tilecoll WATER, WATER, WATER, WATER ; f5
+	tilecoll WATER, WATER, WATER, WATER ; f6
+	tilecoll WALL, WALL, WALL, WALL ; f7
+	tilecoll WALL, WALL, WALL, WALL ; f8
+	tilecoll FLOOR, WALL, WALL, WALL ; f9
+	tilecoll FLOOR, FLOOR, FLOOR, WALL ; fa
+	tilecoll WALL, FLOOR, WALL, WALL ; fb
+	tilecoll FLOOR, FLOOR, WALL, FLOOR ; fc
+	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; fd
+	tilecoll WALL, FLOOR, WALL, FLOOR ; fe
