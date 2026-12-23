@@ -154,7 +154,7 @@
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 99
 	tilecoll TOP_WALL, TOP_WALL, FLOOR, FLOOR ; 9a
 	tilecoll WALL, FLOOR, WALL, FLOOR ; 9b
-	tilecoll WALL, WALL, FLOOR, FLOOR ; 9c
+	tilecoll FLOOR, WARP_CARPET_RIGHT, FLOOR, WARP_CARPET_RIGHT ; 9c
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 9d
 	tilecoll FLOOR, WALL, FLOOR, WALL ; 9e
 	tilecoll WALL, WALL, FLOOR, WALL ; 9f
@@ -222,7 +222,7 @@
 	tilecoll WALL, WALL, WALL, WALL ; dd
 	tilecoll WALL, WALL, WALL, WALL ; de
 	tilecoll WALL, WALL, FLOOR, FLOOR ; df
-	tilecoll FLOOR, FLOOR, WALL, FLOOR ; e0
+	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; e0
 	tilecoll FLOOR, WALL, FLOOR, FLOOR ; e1
 	tilecoll FLOOR, FLOOR, WALL, FLOOR ; e2
 	tilecoll FLOOR, FLOOR, FLOOR, WALL ; e3
