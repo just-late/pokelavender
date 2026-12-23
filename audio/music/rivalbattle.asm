@@ -217,10 +217,8 @@ Music_RivalBattle_Ch1:
 	rest 4
 	note C_, 2
 	rest 4
-	octave 3
-	note A#, 2
+	note D_, 2
 	rest 4
-	octave 4
 	note C_, 2
 	rest 16
 	rest 2
@@ -624,7 +622,7 @@ Music_RivalBattle_Ch2:
 	note A#, 4
 	note G_, 2
 	rest 4
-	note G_, 2
+	note A#, 2
 	rest 4
 	note G_, 2
 	rest 16
@@ -747,7 +745,8 @@ Music_RivalBattle_Ch2:
 
 .sub2:
 	volume_envelope 12, 8
-	duty_cycle 3
+	duty_cycle 0
+	vibrato 5, 1, 2
 	note A#, 2
 	octave 2
 	note C_, 2
@@ -761,27 +760,46 @@ Music_RivalBattle_Ch2:
 	sound_ret
 
 Music_RivalBattle_Ch3:
-	note_type 12, 1, 4
+	note_type 12, 1, 3
+	octave 3
+	note C_, 2
 	octave 2
-	note C_, 2
-	note G_, 2
-	note F_, 2
-	note G_, 2
-	note C_, 2
-	note D#, 2
-	note F_, 2
-	note D#, 2
+	note G_, 1
+	octave 3
+	rest 1
 	note D_, 2
-	note D#, 2
-	note C_, 2
-	octave 1
-	note A#, 2
 	octave 2
-	note F_, 2
-	note G_, 2
-	note A#, 2
+	note G#, 1
+	octave 3
+	rest 1
+	note D#, 2
+	octave 2
+	note A#, 1
+	rest 1
+	octave 3
+	note C_, 1
+	octave 2
+	note B_, 1
+	note A#, 1
+	note A_, 1
+	octave 3
+	note C_, 2
+	octave 2
+	note G_, 1
+	rest 1
+	octave 3
+	note D_, 2
+	octave 2
+	note G#, 1
+	rest 1
 	octave 3
 	note D#, 2
+	note E_, 1
+	note F_, 1
+	note F#, 1
+	note G#, 1
+	note A#, 1
+	note B_, 1
 	octave 8
 .mainLoop:
 	octave 2
@@ -800,46 +818,45 @@ Music_RivalBattle_Ch3:
 	rest 1
 	octave 3
 	note G_, 2
-	note_type 12, 1, 4
+	note_type 12, 1, 3
 	note C_, 2
 	note G_, 2
 	octave 1
 	sound_call .sub2
-	note_type 12, 1, 4
-	octave 3
+	note_type 12, 1, 3
+	octave 4
 	note C_, 2
+	octave 3
 	note G_, 2
 	note C_, 2
 	note G_, 2
-	note C_, 1
+	note D_, 1
 	rest 1
-	note G_, 1
+	note G#, 1
 	rest 1
-	note C_, 1
+	note D#, 1
 	rest 1
-	note G_, 1
-	rest 1
-	octave 2
 	note A#, 1
 	rest 1
+	note F_, 1
+	rest 1
+	octave 4
+	note C_, 1
+	rest 1
 	octave 3
-	note F_, 1
-	rest 1
-	note F_, 1
-	rest 1
-	octave 2
 	note A#, 1
 	rest 1
+	note F_, 1
+	rest 1
+	octave 4
+	note C_, 1
 	octave 3
-	note F_, 1
 	rest 1
-	note F_, 1
-	rest 1
-	octave 2
 	note A#, 1
 	rest 1
-	octave 3
 	note F_, 1
+	rest 1
+	note A#, 1
 	rest 1
 	note C_, 1
 	rest 1
@@ -847,291 +864,469 @@ Music_RivalBattle_Ch3:
 	rest 1
 	note G_, 1
 	rest 1
+	note D_, 1
+	rest 1
+	note G#, 1
+	rest 1
+	note G#, 1
+	rest 1
+	note D#, 1
+	rest 1
+	note A#, 1
+	rest 1
+	note F_, 2
+	note A#, 1
+	rest 1
+	note F_, 2
+	note A#, 1
+	rest 1
+	note F_, 1
+	rest 1
+	note F_, 1
+	rest 1
+	note F_, 1
+	note E_, 1
+	note D#, 1
+	note D_, 1
+	note C_, 1
+	octave 2
+	rest 1
+	note G_, 2
+	octave 3
 	note C_, 1
 	rest 1
 	note G_, 1
 	rest 1
-	note G_, 1
+	note C_, 1
+	octave 2
 	rest 1
+	note G_, 2
+	octave 3
 	note C_, 1
 	rest 1
 	note G_, 1
 	rest 1
 	octave 1
 	sound_call .sub3
+	note_type 12, 1, 0
+	rest 1
+	octave 3
+	volume_envelope 1, 3
+	note G#, 1
+	rest 1
+	note D#, 1
+	rest 1
+	octave 2
+	note B_, 1
+	octave 3
+	rest 1
+	note D_, 1
+	rest 1
+	note F_, 1
+	rest 1
+	note G#, 1
+	rest 1
+	note G#, 1
+	note G_, 1
+	note F#, 1
+	note F_, 1
+	note D#, 1
+	rest 1
+	note C_, 1
+	rest 1
+	note C_, 1
+	octave 2
+	rest 1
+	note G_, 1
+	rest 1
+	octave 3
+	note C_, 1
+	rest 1
+	note C_, 1
+	rest 1
+	note D#, 1
+	rest 1
+	note C_, 1
 	rest 1
 	octave 1
 	sound_call .sub3
 	note_type 12, 1, 0
 	rest 1
 	octave 1
-	volume_envelope 1, 4
-	note G#, 1
+	sound_call .sub4
+	octave 3
+	note F#, 1
 	octave 2
-	rest 1
-	note D#, 1
-	rest 1
-	note D#, 1
+	sound_call .sub6
+	octave 3
+	note G#, 1
+	octave 1
+	sound_call .sub4
+	note_type 12, 1, 0
 	rest 1
 	octave 1
+	sound_call .sub5
+	octave 3
+	note F#, 1
+	octave 1
+	sound_call .sub5
+	note_type 12, 1, 0
+	rest 1
+	sound_call .sub6
+	note_type 12, 1, 0
+	rest 1
+	octave 3
+	volume_envelope 1, 3
 	note G#, 1
 	rest 1
-	octave 2
+	octave 4
+	note C_, 2
 	note D#, 1
 	rest 1
-	note D#, 1
+	octave 3
+	note G#, 1
 	rest 1
-	octave 1
+	octave 4
+	note C_, 2
+	note G_, 1
+	rest 1
+	note G_, 1
+	note G#, 1
+	note A_, 1
+	note A#, 1
+	octave 5
+	note C_, 1
+	rest 1
+	octave 4
 	note A#, 1
 	rest 1
+	note G_, 1
+	note F#, 1
+	note F_, 1
+	note E_, 1
+	note D#, 1
+	rest 1
+	note C_, 1
+	rest 1
+	octave 3
+	note G_, 1
+	note G#, 1
+	note A_, 1
+	note A#, 1
+	octave 4
+	note C_, 1
+	rest 1
+	octave 3
+	note A#, 1
+	rest 1
+	note G_, 1
+	note F#, 1
+	note F_, 1
+	note E_, 1
+	note C_, 1
+	rest 1
+	note D#, 1
+	rest 1
+	note G_, 1
+	note G#, 1
+	note A_, 1
+	note A#, 1
+	octave 4
+	note C_, 2
+	octave 3
+	note G_, 1
+	rest 1
+	note C_, 1
+	rest 1
+	octave 4
+	note D_, 2
+	octave 3
+	note G#, 2
+	note D_, 2
+	octave 4
+	note C_, 2
+	octave 3
+	note G_, 1
+	rest 1
+	note G#, 1
+	note G_, 1
+	note F_, 1
+	note D#, 1
+	note A#, 1
+	rest 1
+	octave 4
+	note C_, 1
+	rest 1
+	octave 3
+	note G_, 1
+	rest 1
+	note D#, 1
+	rest 1
+	note G#, 1
+	note F_, 1
+	note D#, 1
 	octave 2
+	note B_, 1
+	sound_call .sub8
+	note_type 12, 1, 0
+	rest 3
+	octave 3
+	volume_envelope 1, 3
 	note F_, 1
 	rest 1
-	note C_, 1
+	note D_, 1
 	rest 1
-	note G_, 1
-	rest 1
-	note G_, 1
-	rest 1
-	note C_, 1
-	rest 1
-	note G_, 1
-	rest 1
-	note G_, 1
-	rest 1
-	octave 1
+	octave 2
 	note B_, 1
 	rest 1
-	octave 2
-	note G_, 1
-	rest 1
-	octave 1
-	sound_call .sub3
-	note_type 12, 1, 0
-	rest 1
-	octave 1
-	sound_call .sub4
-	rest 1
-	sound_call .sub6
-	rest 1
-	octave 1
-	sound_call .sub4
-	note_type 12, 1, 0
-	rest 1
-	octave 1
-	sound_call .sub5
-	rest 1
-	octave 1
-	sound_call .sub5
-	note_type 12, 1, 0
-	rest 1
-	sound_call .sub6
-	note_type 12, 1, 0
-	rest 1
-	octave 1
-	sound_call .sub7
-	rest 1
-	note C_, 1
-	rest 1
-	note G_, 1
-	rest 1
-	note G_, 1
-	rest 1
-	note C_, 1
-	rest 1
-	note G_, 1
-	rest 1
-	note G_, 1
-	rest 1
-	note C_, 1
-	rest 1
-	note G_, 1
-	rest 1
-	octave 1
-	sound_call .sub7
-	note_type 12, 1, 0
-	rest 1
-	sound_call .sub8
-	rest 3
-	octave 1
-	note A#, 1
-	rest 1
-	note A#, 1
-	rest 1
-	octave 2
-	note F_, 1
-	rest 1
-	octave 1
-	note A#, 1
-	rest 1
-	note A#, 1
-	octave 2
-	rest 1
-	note F_, 1
-	octave 1
-	rest 1
-	note A#, 1
-	rest 3
-	octave 2
-	sound_call .sub8
-	note_type 12, 1, 0
-	rest 3
-	octave 1
-	volume_envelope 1, 4
+	octave 3
 	note G#, 1
+	rest 1
+	note D_, 1
+	rest 1
+	octave 2
+	note B_, 1
 	rest 1
 	note G#, 1
 	rest 1
+	note F_, 1
+	rest 1
+	octave 3
+	note C_, 1
 	octave 2
+	rest 1
+	note G_, 1
+	rest 1
+	note C_, 2
+	note G_, 1
+	rest 1
+	octave 3
+	note C_, 1
+	octave 2
+	rest 1
+	note G_, 1
+	rest 1
+	note C_, 2
+	note G_, 1
+	rest 1
+	octave 1
+	note A#, 1
+	rest 1
+	octave 2
+	note D_, 1
+	rest 1
+	note F_, 1
+	rest 1
+	note G#, 1
+	rest 1
+	note A#, 1
+	rest 1
+	octave 3
+	note C_, 1
+	rest 1
+	note D_, 1
+	rest 1
+	note F_, 1
+	rest 1
+	note G_, 1
+	rest 1
+	note C_, 2
+	octave 2
+	note G_, 1
+	rest 1
+	octave 3
+	note C_, 1
+	octave 2
+	rest 1
+	note C_, 1
+	rest 1
+	note G_, 1
+	rest 1
+	note C_, 1
+	rest 3
+	octave 1
+	note B_, 2
+	octave 2
+	note D_, 1
+	rest 1
+	note F_, 1
+	rest 1
+	note G#, 1
+	rest 1
+	note B_, 2
+	note F_, 1
+	rest 1
+	note D_, 1
+	rest 1
+	octave 1
+	note B_, 2
+	note A#, 2
+	octave 2
+	note D_, 1
+	rest 1
+	note F_, 1
+	rest 1
+	note G#, 1
+	rest 1
+	note A#, 1
+	rest 1
+	octave 3
+	note D_, 1
+	rest 1
+	note F_, 1
+	rest 1
+	pitch_slide 1, 1, G#
+	note A#, 2
+	octave 2
+	note G#, 2
+	rest 2
+	octave 3
+	note D#, 2
+	octave 2
+	note G#, 2
+	rest 2
+	octave 3
+	note D#, 2
+	octave 2
+	note G#, 2
+	rest 2
+	note G#, 1
+	rest 1
+	note G#, 1
+	octave 3
+	rest 1
+	note D#, 2
+	octave 2
+	note G#, 2
+	rest 2
+	octave 3
+	note D#, 2
+	octave 2
+	note G#, 2
+	rest 2
+	note A#, 1
+	rest 1
+	note A#, 1
+	rest 1
+	octave 3
+	note F_, 2
+	octave 2
+	note A#, 2
+	rest 2
+	octave 3
+	note F_, 2
+	octave 2
+	note A#, 2
+	rest 2
+	note A#, 2
+	rest 2
+	octave 3
+	note F_, 2
+	octave 2
+	note A#, 2
+	rest 2
+	octave 3
+	note F_, 2
+	octave 2
+	note A#, 2
+	rest 2
+	octave 3
+	note D_, 2
+	rest 2
+	note F_, 2
+	note G#, 2
+	rest 2
+	note F_, 2
+	note G#, 2
+	note A#, 2
+	octave 4
+	note C_, 2
+	octave 3
+	note G_, 1
+	rest 1
 	note D#, 1
 	rest 1
-	octave 1
-	note G#, 1
-	rest 1
-	note G#, 1
-	rest 1
+	note C_, 2
 	octave 2
+	note G_, 1
+	rest 1
 	note D#, 1
 	rest 1
-	octave 1
+	note C_, 2
+	note D_, 2
+	note C_, 2
+	note G_, 1
+	rest 1
+	note D_, 2
 	note G#, 1
-	rest 3
-	octave 2
-	note C_, 1
 	rest 1
-	note C_, 1
-	rest 1
-	note G_, 1
-	rest 1
-	note C_, 1
-	rest 1
-	note C_, 1
-	rest 1
-	note G_, 1
-	rest 1
-	note C_, 1
-	rest 3
-	octave 1
+	note D#, 2
 	note A#, 1
 	rest 1
-	note A#, 1
+	note F_, 2
+	octave 3
+	note C_, 1
 	rest 1
 	octave 2
+	note G_, 2
+	octave 3
+	note D_, 1
+	rest 1
+	octave 2
+	note G#, 2
+	octave 3
+	note D#, 1
+	rest 1
+	octave 2
+	note A#, 2
+	octave 3
 	note F_, 1
-	octave 1
 	rest 1
-	note A#, 1
-	rest 1
-	note A#, 1
-	rest 1
+	note G_, 2
+	note A#, 2
 	octave 2
-	note F_, 1
-	octave 1
+	sound_call .sub10
+	note_type 12, 1, 0
+	sound_call .sub10
+	note_type 12, 1, 3
+	octave 4
+	note C_, 1
+	octave 3
 	rest 1
-	note A#, 1
-	rest 3
-	octave 2
+	note G_, 2
+	note C_, 2
+	note G_, 2
+	octave 4
 	note C_, 1
 	rest 1
+	octave 3
+	note G_, 2
 	note C_, 1
 	rest 1
 	note G_, 1
 	rest 1
-	note C_, 1
-	rest 1
-	note C_, 1
-	rest 1
+	note D_, 2
 	note G_, 1
 	rest 1
+	note D#, 2
+	note A#, 1
+	rest 1
+	note F_, 2
+	octave 4
 	note C_, 1
-	rest 3
-	octave 1
-	sound_call .sub9
-	rest 2
-	sound_call .sub9
-	note_type 12, 1, 0
-	rest 2
-	octave 1
-	volume_envelope 1, 4
-	note G#, 2
-	octave 2
-	rest 2
-	note D#, 2
-	octave 1
-	note G#, 2
-	octave 2
-	rest 2
-	note D#, 2
-	octave 1
-	note G#, 2
-	rest 2
-	note G#, 2
-	rest 2
-	octave 2
-	note D#, 2
-	octave 1
-	note G#, 2
-	rest 2
-	octave 2
-	note D#, 2
-	octave 1
-	note G#, 2
-	rest 2
-	note A#, 2
-	octave 2
-	rest 2
-	note F_, 2
-	octave 1
-	note A#, 2
-	rest 2
-	octave 2
-	note F_, 2
-	octave 1
-	note A#, 2
-	rest 2
-	note A#, 2
-	rest 2
-	octave 2
-	note F_, 2
-	octave 1
-	note A#, 2
-	rest 2
-	octave 2
-	note F_, 2
-	octave 1
-	note A#, 2
-	rest 2
-	octave 2
-	note C_, 2
-	rest 2
+	octave 3
+	rest 1
 	note G_, 2
-	note C_, 2
-	rest 2
-	note G_, 2
-	note C_, 2
-	rest 2
-	note C_, 2
-	rest 2
-	note G_, 2
-	note C_, 2
-	rest 2
-	note G_, 2
-	note C_, 2
-	rest 2
-	sound_call .sub10
-	sound_call .sub10
-	note_type 12, 1, 0
-	sound_call .sub10
-	note_type 12, 1, 0
-	sound_call .sub11
-	sound_call .sub11
+	octave 4
+	note D_, 1
+	rest 1
 	note_type 12, 1, 0
 	octave 2
 	sound_jump .mainLoop
 
 .sub1:
-	volume_envelope 1, 4
 	octave 4
+	volume_envelope 1, 3
 	note C_, 1
 	rest 1
 	octave 3
@@ -1149,43 +1344,42 @@ Music_RivalBattle_Ch3:
 	sound_ret
 
 .sub10:
-	volume_envelope 1, 4
-	note C_, 2
+	octave 4
+	volume_envelope 1, 3
+	note C_, 1
+	octave 3
+	rest 1
 	note G_, 2
 	note C_, 2
 	note G_, 2
-	note C_, 2
+	octave 4
+	note C_, 1
+	rest 1
+	octave 3
 	note G_, 2
-	note C_, 2
-	note G_, 2
-	octave 1
-	note A#, 2
-	octave 2
+	note C_, 1
+	rest 1
+	note G_, 1
+	rest 1
+	note A#, 1
+	rest 1
 	note F_, 2
-	octave 1
-	note A#, 2
 	octave 2
+	note A#, 1
+	rest 1
+	octave 3
+	note F_, 1
+	rest 1
+	note A#, 1
+	rest 1
 	note F_, 2
-	octave 1
-	note A#, 2
 	octave 2
-	note F_, 2
-	octave 1
-	note A#, 2
+	note A#, 1
+	rest 1
+	octave 3
+	note F_, 1
 	octave 2
-	note F_, 2
-	sound_ret
-
-.sub11:
-	volume_envelope 1, 4
-	note C_, 2
-	note G_, 2
-	note C_, 2
-	note G_, 2
-	note C_, 2
-	note G_, 2
-	note C_, 2
-	note G_, 2
+	rest 1
 	sound_ret
 
 .sub2:
@@ -1209,163 +1403,127 @@ Music_RivalBattle_Ch3:
 	sound_ret
 
 .sub3:
-	note A#, 1
-	octave 2
-	rest 1
+	octave 3
 	note F_, 1
 	rest 1
-	note F_, 1
-	rest 1
-	octave 1
 	note A#, 1
 	rest 1
-	octave 2
 	note F_, 1
 	rest 1
-	note F_, 1
-	rest 1
-	octave 1
 	note A#, 1
 	rest 1
-	octave 2
 	note F_, 1
 	rest 1
+	note F_, 1
+	rest 1
+	note F_, 1
+	note E_, 1
+	note D#, 1
+	note D_, 1
 	note C_, 1
+	octave 2
+	rest 1
+	note G#, 2
+	octave 3
+	note D_, 1
+	rest 1
+	note G#, 1
+	rest 1
+	note D#, 2
+	octave 2
+	note A#, 1
+	rest 1
+	octave 3
+	note D#, 1
 	rest 1
 	note G_, 1
-	rest 1
-	note G_, 1
-	rest 1
-	note C_, 1
-	rest 1
-	note G_, 1
-	rest 1
-	note G_, 1
-	rest 1
-	note C_, 1
-	rest 1
-	note G_, 1
+	octave 2
 	sound_ret
 
 .sub4:
-	volume_envelope 1, 4
-	note A#, 1
-	octave 2
-	rest 1
-	note F_, 1
-	rest 1
-	note F_, 1
-	octave 1
-	rest 1
+	octave 3
+	volume_envelope 1, 3
 	note A#, 1
 	rest 1
+	note F_, 1
+	rest 1
 	octave 2
-	note F_, 1
-	rest 1
-	note F_, 1
-	rest 1
-	octave 1
 	note A#, 1
 	rest 1
-	octave 2
+	octave 4
+	note D_, 1
+	octave 3
+	rest 1
+	note G#, 1
+	rest 1
 	note F_, 1
+	rest 1
+	note D#, 1
+	note E_, 1
+	note F_, 1
+	octave 2
 	sound_ret
 
 .sub5:
-	volume_envelope 1, 4
+	octave 4
+	volume_envelope 1, 3
+	note C_, 1
+	octave 3
+	rest 1
+	note D#, 1
+	rest 1
+	note C_, 1
+	rest 1
 	note G#, 1
 	rest 1
+	note F_, 1
+	rest 1
+	note D_, 1
+	rest 1
+	note D#, 1
+	note E_, 1
+	note F_, 1
 	octave 2
-	note D#, 1
-	rest 1
-	note D#, 1
-	rest 1
-	octave 1
-	note G#, 1
-	rest 1
-	octave 2
-	note D#, 1
-	rest 1
-	note D#, 1
-	rest 1
-	octave 1
-	note G#, 1
-	rest 1
-	octave 2
-	note D#, 1
 	sound_ret
 
 .sub6:
-	octave 2
-	volume_envelope 1, 4
-	note C_, 1
-	rest 1
-	note G_, 1
-	rest 1
-	note G_, 1
-	rest 1
-	note C_, 1
-	rest 1
-	note G_, 1
-	rest 1
-	note G_, 1
-	rest 1
-	note C_, 1
-	rest 1
-	note G_, 1
-	sound_ret
-
-.sub7:
-	volume_envelope 1, 4
+	octave 3
+	volume_envelope 1, 3
 	note A#, 1
 	rest 1
+	note G_, 1
+	rest 1
+	note D#, 1
+	rest 1
+	note G#, 1
+	rest 1
+	note F_, 1
+	rest 1
+	note D_, 1
+	rest 1
+	note F_, 1
+	note F#, 1
+	note G_, 1
 	octave 2
-	note F_, 1
-	rest 1
-	note F_, 1
-	rest 1
-	octave 1
-	note A#, 1
-	rest 1
-	octave 2
-	note F_, 1
-	rest 1
-	note F_, 1
-	rest 1
-	octave 1
-	note A#, 1
-	rest 1
-	octave 2
-	note F_, 1
 	sound_ret
 
 .sub8:
-	volume_envelope 1, 4
+	octave 3
+	volume_envelope 1, 3
 	note C_, 1
 	rest 1
+	note G_, 2
+	octave 4
 	note C_, 1
 	rest 1
+	octave 3
+	note C_, 2
 	note G_, 1
 	rest 1
+	octave 4
 	note C_, 1
 	rest 1
+	octave 3
 	note C_, 1
-	rest 1
-	note G_, 1
-	rest 1
-	note C_, 1
-	sound_ret
-
-.sub9:
-	note A#, 2
-	rest 2
 	octave 2
-	note F_, 2
-	octave 1
-	note A#, 2
-	rest 2
-	octave 2
-	note F_, 2
-	octave 1
-	note A#, 2
 	sound_ret
