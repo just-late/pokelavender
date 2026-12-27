@@ -1,4 +1,4 @@
-Route6_MapScriptHeader:
+Route5_MapScriptHeader:
 	def_scene_scripts
 
 	def_callbacks
@@ -18,20 +18,20 @@ Route6_MapScriptHeader:
 	object_event 27, 44, SPRITE_TWIN, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_GENERICTRAINER, 1, GenericTrainerTwinsDayanddani2, -1
 	object_event 10, 35, SPRITE_YOUNGSTER, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, 0, OBJECTTYPE_GENERICTRAINER, 1, GenericTrainerYoungsterChaz, -1
 	object_event 28, 41, SPRITE_BATTLE_GIRL, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_NPC_RED, OBJECTTYPE_GENERICTRAINER, 4, GenericTrainerGuitaristfWanda, -1
-	person_event SPRITE_DONPHAN_OW, 11, 17, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, 0, PERSONTYPE_SCRIPT, 0, Route6DonphanScript, EVENT_MIGRATION_STAGE_1_ENDS
-	person_event SPRITE_DONPHAN_OW, 10, 19, SPRITEMOVEDATA_WANDER, 2, 0, -1, -1, 0, PERSONTYPE_SCRIPT, 0, Route6DonphanScript, EVENT_MIGRATION_STAGE_1_ENDS
-	person_event SPRITE_DONPHAN_OW,  9, 16, SPRITEMOVEDATA_WANDER, 0, 2, -1, -1, 0, PERSONTYPE_SCRIPT, 0, Route6DonphanScript, EVENT_MIGRATION_STAGE_1_ENDS
-	person_event SPRITE_DONPHAN_OW, 26, 12, SPRITEMOVEDATA_WANDER, 0, 2, -1, -1, 0, PERSONTYPE_SCRIPT, 0, Route6DonphanScript, EVENT_MIGRATION_STAGE_1_ENDS
-	person_event SPRITE_DONPHAN_OW, 24, 19, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, 0, PERSONTYPE_SCRIPT, 0, Route6DonphanScript, EVENT_MIGRATION_STAGE_1_ENDS
-	person_event SPRITE_DONPHAN_OW, 20, 16, SPRITEMOVEDATA_WANDER, 0, 2, -1, -1, 0, PERSONTYPE_SCRIPT, 0, Route6DonphanScript, EVENT_MIGRATION_STAGE_1_ENDS
-	person_event SPRITE_DONPHAN_OW, 22, 15, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, 0, PERSONTYPE_SCRIPT, 0, Route6DonphanScript, EVENT_MIGRATION_STAGE_1_ENDS
-	person_event SPRITE_DONPHAN_OW, 20, 21, SPRITEMOVEDATA_WANDER, 2, 2, -1, -1, 0, PERSONTYPE_SCRIPT, 0, Route6DonphanScript, EVENT_MIGRATION_STAGE_1_ENDS
-	person_event SPRITE_DONPHAN_OW, 28, 11, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, 0, PERSONTYPE_SCRIPT, 0, Route6DonphanScript, EVENT_MIGRATION_STAGE_1_ENDS
+	person_event SPRITE_DONPHAN_OW, 11, 17, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, 0, PERSONTYPE_SCRIPT, 0, Route5DonphanScript, EVENT_MIGRATION_STAGE_1_ENDS
+	person_event SPRITE_DONPHAN_OW, 10, 19, SPRITEMOVEDATA_WANDER, 2, 0, -1, -1, 0, PERSONTYPE_SCRIPT, 0, Route5DonphanScript, EVENT_MIGRATION_STAGE_1_ENDS
+	person_event SPRITE_DONPHAN_OW,  9, 16, SPRITEMOVEDATA_WANDER, 0, 2, -1, -1, 0, PERSONTYPE_SCRIPT, 0, Route5DonphanScript, EVENT_MIGRATION_STAGE_1_ENDS
+	person_event SPRITE_DONPHAN_OW, 26, 12, SPRITEMOVEDATA_WANDER, 0, 2, -1, -1, 0, PERSONTYPE_SCRIPT, 0, Route5DonphanScript, EVENT_MIGRATION_STAGE_1_ENDS
+	person_event SPRITE_DONPHAN_OW, 24, 19, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, 0, PERSONTYPE_SCRIPT, 0, Route5DonphanScript, EVENT_MIGRATION_STAGE_1_ENDS
+	person_event SPRITE_DONPHAN_OW, 20, 16, SPRITEMOVEDATA_WANDER, 0, 2, -1, -1, 0, PERSONTYPE_SCRIPT, 0, Route5DonphanScript, EVENT_MIGRATION_STAGE_1_ENDS
+	person_event SPRITE_DONPHAN_OW, 22, 15, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, 0, PERSONTYPE_SCRIPT, 0, Route5DonphanScript, EVENT_MIGRATION_STAGE_1_ENDS
+	person_event SPRITE_DONPHAN_OW, 20, 21, SPRITEMOVEDATA_WANDER, 2, 2, -1, -1, 0, PERSONTYPE_SCRIPT, 0, Route5DonphanScript, EVENT_MIGRATION_STAGE_1_ENDS
+	person_event SPRITE_DONPHAN_OW, 28, 11, SPRITEMOVEDATA_WANDER, 1, 1, -1, -1, 0, PERSONTYPE_SCRIPT, 0, Route5DonphanScript, EVENT_MIGRATION_STAGE_1_ENDS
 
-Route6DonphanScript:
+Route5DonphanScript:
 	faceplayer
 	cry DONPHAN
-	jumptext Route6DonphanText
+	jumptext Route5DonphanText
 
 GenericTrainerPokefanmRex:
 	generictrainer POKEFANM, REX, EVENT_BEAT_POKEFANM_REX, PokefanmRexSeenText, PokefanmRexBeatenText
@@ -141,7 +141,7 @@ GenericTrainerGuitaristfWanda:
 	line "and not won…"
 	done
 
-Route6AdvancedTipsSignText:
+Route5AdvancedTipsSignText:
 	text "Advanced Tips!"
 
 	para "Some items may"
@@ -159,7 +159,7 @@ Route6AdvancedTipsSignText:
 	cont "opponent!"
 	done
 
-Route6DonphanText:
+Route5DonphanText:
 	text "The DONPHAN"
 	line "huffed heartily."
 	done
