@@ -11,7 +11,7 @@ Route7_MapScriptHeader:
 
 	def_bg_events
 	bg_event 35, 15, BGEVENT_JUMPTEXT, Route7UndergroundPathSignText
-	bg_event  6, 15, BGEVENT_JUMPTEXT, Route7LockedDoorText
+	bg_event  7, 17, BGEVENT_JUMPTEXT, Route7LockedDoorText
 
 	def_object_events
 	object_event 26, 13, SPRITE_BIG_SNORLAX, SPRITEMOVEDATA_SNORLAX, 0, 0, -1, -1, 0, PERSONTYPE_SCRIPT, 0, Route7Snorlax, EVENT_ROUTE_8_SNORLAX
