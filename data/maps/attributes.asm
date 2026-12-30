@@ -255,28 +255,23 @@ ENDM
 	connection west, VermilionCity, VERMILION_CITY, -5
 	connection east, Route12South, ROUTE_12_SOUTH, -17
 
-	map_attributes LavenderTown, LAVENDER_TOWN, $2c, NORTH | SOUTH | WEST
+	map_attributes LavenderTown, LAVENDER_TOWN, $2c, NORTH | SOUTH
 	connection north, Route10South, ROUTE_10_SOUTH, 0
 	connection south, Route12North, ROUTE_12_NORTH, 0
-	connection west, Route8, ROUTE_8, 0
 
 	map_attributes VermilionCity, VERMILION_CITY, $43, EAST
 	connection east, Route11, ROUTE_11, 5
 
-	map_attributes Route6, ROUTE_6, $f, WEST ; | EAST
+	map_attributes Route6, ROUTE_6, $f, SOUTH
+	connection south, Route8, ROUTE_8, 0
+
+	map_attributes SaffronCity, SAFFRON_CITY, $f, 0
+
+	map_attributes Route5, ROUTE_5, $f, WEST ; | EAST
 	connection west, LocovineTown, LOCOVINE_TOWN, 0
 
-	map_attributes SaffronCity, SAFFRON_CITY, $f, NORTH | WEST | EAST
-	connection north, Route5, ROUTE_5, 5
-	connection west, Route7, ROUTE_7, 6
-	connection east, Route8, ROUTE_8, 4
-
-	map_attributes Route5, ROUTE_5, $f, SOUTH
-	connection south, SaffronCity, SAFFRON_CITY, -5
-
-	map_attributes Route8, ROUTE_8, $2c, WEST | EAST
-	connection west, SaffronCity, SAFFRON_CITY, -4
-	connection east, LavenderTown, LAVENDER_TOWN, 0
+	map_attributes Route8, ROUTE_8, $2c, NORTH
+	connection north, Route6, ROUTE_6, 0
 
 	map_attributes Route9, ROUTE_9, $2c, EAST
 	connection east, Route10North, ROUTE_10_NORTH, -6
@@ -365,7 +360,7 @@ ENDM
 	map_attributes OredaleCity, OREDALE_CITY, $05, 0
 
 	map_attributes LocovineTown, LOCOVINE_TOWN, $43, EAST
-	connection east, Route6, ROUTE_6, 0
+	connection east, Route5, ROUTE_5, 0
 
 	map_attributes SproutTower1F, SPROUT_TOWER_1F, $0, 0
 	map_attributes SproutTower2F, SPROUT_TOWER_2F, $0, 0

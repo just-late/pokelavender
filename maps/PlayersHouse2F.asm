@@ -126,8 +126,14 @@ DebugPosterScript:
 	writetext DebugPosterTeamText
 	yesorno
 	iffalsefwd .NoScript
-	givepoke KOTORA, 15
+	givepoke QWILFISH, 55
+	givepoke QWILFISH, 51
+	givepoke QWILFISH, 64
+	givepoke QWILFISH, 46
+	givepoke QWILFISH, 47
+	givepoke QWILFISH, 72
 	givekeyitem GBC_SOUNDS
+	giveitem RARE_CANDY, 99
 	givekeyitem WAILMER_PAIL
 	setflag ENGINE_POKEDEX
 .NoScript

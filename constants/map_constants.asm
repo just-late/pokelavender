@@ -185,6 +185,7 @@ ENDM
 	map_const BLOSSOM_CITY_DOCKS,						  15, 14 ;  4
 	map_const BLOSSOM_CITY_SOUTH,						  21, 19 ;  5
 	map_const BLOSSOM_SOUTH_RESTAURANT,					   4,  4 ;  6
+	map_const ROUTE_7,                                    24, 16 ;  1
 
 	newgroup                                                     ;  9
 	map_const LAKE_OF_RAGE_HIDDEN_POWER_HOUSE,             4,  4 ;  1
@@ -392,7 +393,6 @@ ENDM
 	map_const YELLOW_FOREST,                              29, 26 ;  7
 
 	newgroup                                                     ; 21
-	map_const ROUTE_7,                                    10,  9 ;  1
 	map_const ROUTE_16_NORTHEAST,                         11, 11 ;  2
 	map_const ROUTE_16_SOUTH,                             11, 11 ;  3
 	map_const ROUTE_17,                                   10, 63 ;  4
@@ -526,7 +526,6 @@ ENDM
 	map_const SILPH_CO_3F,                                 8,  4 ;  9
 	map_const COPYCATS_HOUSE_1F,                           4,  4 ; 10
 	map_const COPYCATS_HOUSE_2F,                           4,  3 ; 11
-	map_const ROUTE_5,                                    10, 17 ; 12
 	map_const ROUTE_5_UNDERGROUND_ENTRANCE,                4,  4 ; 13
 	map_const ROUTE_5_SAFFRON_CITY_GATE,                   5,  4 ; 14
 	map_const ROUTE_5_CLEANSE_TAG_SPEECH_HOUSE,            4,  4 ; 15
@@ -687,6 +686,7 @@ ENDM
 
 	newgroup
 	map_const LOCOVINE_TOWN,							  15, 19 ;  1
-	map_const ROUTE_6,									  23, 26 ;  2
+	map_const ROUTE_6,									  29, 15 ;  2
+	map_const ROUTE_5,									  23, 26 ;  3
 
 DEF NUM_MAP_GROUPS EQU const_value ; 38
