@@ -653,7 +653,6 @@ ENDM
 	map_const SAFFRON_CITY,                               20, 19 ;  1
 	map_const SHAMOUTI_SHRINE_RUINS,                      12, 17 ;  2
 	map_const OREDALE_CITY,								  28, 28 ;  3
-	map_const ROUTE_8,                                    30, 21 ;  1
 
 	newgroup                                                     ; 36
 	map_const RUGGED_ROAD_NORTH,                          17,  9 ;  1
@@ -686,7 +685,8 @@ ENDM
 
 	newgroup
 	map_const LOCOVINE_TOWN,							  15, 19 ;  1
-	map_const ROUTE_6,									  29, 15 ;  2
-	map_const ROUTE_5,									  23, 26 ;  3
+	map_const ROUTE_8,									  29, 24 ;  2
+	map_const ROUTE_6,									  29, 15 ;  3
+	map_const ROUTE_5,									  23, 26 ;  4
 
 DEF NUM_MAP_GROUPS EQU const_value ; 38
