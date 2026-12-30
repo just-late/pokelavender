@@ -28,7 +28,7 @@ INCLUDE "audio/music/wildpokemonvictory.asm"
 INCLUDE "audio/music/successfulcapture.asm"
 
 SECTION "Song - route29", ROMX
-INCLUDE "audio/music/route29.asm"
+INCLUDE "audio/music/route9.asm"
 
 SECTION "Song - cherrygrovecity", ROMX
 INCLUDE "audio/music/cherrygrovecity.asm"
@@ -520,7 +520,7 @@ SECTION "Song - mtlavender", ROMX
 INCLUDE "audio/music/mtlavender.asm"
 
 SECTION "Song - oredalecity", ROMX
-INCLUDE "audio/music/oredalecity.asm"
+INCLUDE "audio/music/oredalecity2.asm"
 
 SECTION "Song - countbubbasrevenge", ROMX
 INCLUDE "audio/music/countbubbasrevenge.asm"
@@ -529,6 +529,6 @@ SECTION "Song - september", ROMX
 INCLUDE "audio/music/september.asm"
 
 SECTION "Song - blossomcity", ROMX
-INCLUDE "audio/music/blossomcity.asm"
+INCLUDE "audio/music/blossomcity-test-2.asm"
 
 ENDSECTION

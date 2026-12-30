@@ -10,7 +10,7 @@ Music:
 	dba Music_ElmsLab
 	dba Music_LyraEncounterHGSS
 	dba Music_LyraDepartureHGSS
-	dba Music_Route29
+	dba Music_Route9
 	dba Music_JohtoWildBattle
 	dba Music_JohtoWildBattleNight
 	dba Music_WildPokemonVictory
