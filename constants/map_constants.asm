@@ -184,8 +184,9 @@ ENDM
 	map_const BLOSSOM_CITY_WEST,						  15, 17 ;  3
 	map_const BLOSSOM_CITY_DOCKS,						  15, 14 ;  4
 	map_const BLOSSOM_CITY_SOUTH,						  21, 19 ;  5
-	map_const BLOSSOM_SOUTH_RESTAURANT,					   4,  4 ;  6
-	map_const ROUTE_7,                                    24, 16 ;  1
+	map_const BLOSSOM_UNDERGROUND,						  16, 10 ;  6
+	map_const BLOSSOM_SOUTH_RESTAURANT,					   4,  4 ;  7
+	map_const ROUTE_7,                                    24, 16 ;  8
 
 	newgroup                                                     ;  9
 	map_const LAKE_OF_RAGE_HIDDEN_POWER_HOUSE,             4,  4 ;  1

@@ -1647,6 +1647,10 @@ SECTION "BlossomCitySouth_BlockData", ROMX
 BlossomCitySouth_BlockData:
 	INCBIN "maps/BlossomCitySouth.ablk.lz"
 
+SECTION "BlossomUnderground_BlockData", ROMX
+BlossomUnderground_BlockData:
+	INCBIN "maps/BlossomUnderground.ablk.lz"
+
 SECTION "BlossomSouthRestaurant_BlockData", ROMX
 BlossomSouthRestaurant_BlockData:
 	INCBIN "maps/BlossomSouthRestaurant.ablk.lz"

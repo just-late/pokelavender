@@ -73,6 +73,7 @@ ENDM
 	special_bg_pal map,      BLOSSOM_DEPT_STORE_ROOF,     PAL_TIMEOFDAY, BlossomDeptStoreRoofPalette
 	special_bg_pal map,		 BLOSSOM_GAME_CORNER,		  PAL_SINGLE,    GameCornerPalette
 	special_bg_pal map,	     BLOSSOM_SOUTH_RESTAURANT,	  PAL_SINGLE,	 RestaurantPalette
+	special_bg_pal map, 	 BLOSSOM_UNDERGROUND,		  PAL_SINGLE,	 BlossomUndergroundPalette
 	special_bg_pal landmark, WHIRL_ISLANDS,               PAL_SINGLE,    WhirlIslandsPalette
 	special_bg_pal landmark, MT_MORTAR,                   PAL_SINGLE,    DarkCavePalette
 	special_bg_pal landmark, DARK_CAVE,                   PAL_SINGLE,    DarkCavePalette
@@ -105,6 +106,9 @@ INCLUDE "maps/sandstorm.pal"
 
 RestaurantPalette:
 INCLUDE "maps/BlossomSouthRestaurant.pal"
+
+BlossomUndergroundPalette:
+INCLUDE "maps/BlossomUnderground.pal"
 
 BlindingFlashPalette:
 if !DEF(MONOCHROME)

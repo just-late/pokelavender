@@ -4,6 +4,7 @@ BlossomCityWest_MapScriptHeader:
     def_callbacks
 
     def_warp_events
+	warp_event 12, 11, BLOSSOM_UNDERGROUND, 3
 
     def_coord_events
 

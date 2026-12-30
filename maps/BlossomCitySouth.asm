@@ -6,6 +6,7 @@ BlossomCitySouth_MapScriptHeader:
     def_warp_events
 	warp_event 32, 17, BLOSSOM_GAME_CORNER, 1
 	warp_event  7,  9, BLOSSOM_SOUTH_RESTAURANT, 1
+	warp_event 24,  7, BLOSSOM_UNDERGROUND, 1
 
 	def_coord_events
 
