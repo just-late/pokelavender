@@ -230,4 +230,5 @@ SpriteHeaders:
 	overworld_sprite Graffiti2GFX, STANDING_SPRITE, PAL_OW_DMCA_G
 	overworld_sprite Graffiti3GFX, STANDING_SPRITE, PAL_OW_DITTO_G
 	overworld_sprite Graffiti4GFX, STANDING_SPRITE, PAL_OW_DITTO_G
+	overworld_sprite GangsterSpriteGFX, WALKING_SPRITE, PAL_OW_PURPLE
 	assert_table_length NUM_OVERWORLD_SPRITES

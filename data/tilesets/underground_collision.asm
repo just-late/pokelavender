@@ -75,19 +75,19 @@
 	tilecoll FLOOR, WALL, FLOOR, WALL ; 4a
 	tilecoll FLOOR, SPIN_RIGHT, SPIN_UP, FLOOR ; 4b
 	tilecoll STOP_SPIN, WALL, FLOOR, WALL ; 4c
-	tilecoll FLOOR, SPIN_RIGHT, SPIN_RIGHT, FLOOR ; 4d
-	tilecoll WALL, WALL, WALL, WALL ; 4e
-	tilecoll FLOOR, STOP_SPIN, WALL, WALL ; 4f
-	tilecoll WALL, WALL, WALL, FLOOR ; 50
-	tilecoll FLOOR, WALL, FLOOR, FLOOR ; 51
-	tilecoll FLOOR, FLOOR, WALL, WALL ; 52
-	tilecoll FLOOR, FLOOR, WALL, WALL ; 53
-	tilecoll FLOOR, WALL, WALL, WALL ; 54
-	tilecoll WALL, WALL, WALL, WALL ; 55
-	tilecoll WALL, FLOOR, FLOOR, FLOOR ; 56
-	tilecoll FLOOR, WALL, FLOOR, FLOOR ; 57
+	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 4d
+	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 4e
+	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 4f
+	tilecoll WALL, WALL, WALL, WALL ; 50
+	tilecoll WALL, WALL, WALL, WALL ; 51
+	tilecoll WALL, WALL, FLOOR, FLOOR ; 52
+	tilecoll WALL, WALL, WALL, WALL ; 53
+	tilecoll WALL, WALL, WALL, WALL ; 54
+	tilecoll WALL, WALL, FLOOR, FLOOR ; 55
+	tilecoll FLOOR, FLOOR, FLOOR, LADDER ; 56
+	tilecoll WALL, WALL, WALL, WALL ; 57
 	tilecoll WALL, WALL, WALL, WALL ; 58
-	tilecoll WALL, WALL, WALL, WALL ; 59
+	tilecoll WALL, WALL, FLOOR, FLOOR ; 59
 	tilecoll FLOOR, FLOOR, FLOOR, FLOOR ; 5a
 	tilecoll WALL, WALL, FLOOR, FLOOR ; 5b
 	tilecoll WALL, WALL, FLOOR, FLOOR ; 5c

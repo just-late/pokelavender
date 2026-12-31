@@ -664,3 +664,6 @@ Graffiti3GFX:: INCBIN "gfx/sprites/graffiti_3.2bpp.lz"
 
 SECTION "Graffiti4GFX", ROMX
 Graffiti4GFX:: INCBIN "gfx/sprites/graffiti_4.2bpp.lz"
+
+SECTION "GangsterSpriteGFX", ROMX
+GangsterSpriteGFX:: INCBIN "gfx/sprites/gangster.2bpp.lz"
